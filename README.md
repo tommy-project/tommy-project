@@ -11,6 +11,7 @@ I'm Tommy Wijaya (Tomm), 22, a crypto hunter and builder from Indonesia.
 ## Projects
 
 - [github-core-clone-01](https://github.com/tommy-project/github-core-clone-01) — a GitHub-compatible git forge in one Node process: git smart HTTP, REST v3, GraphQL and MCP, dependency-free (make.fun entry, 120/120 local conformance checks).
+- [azura-bay](https://github.com/tommy-project/azura-bay) — Azura Bay, an open-world crime game in a tidewater city: 7 story missions, wanted stars and police pursuits (make.fun entry, scored 655,632).
 - [csv-reader-speed](https://github.com/tommy-project/csv-reader-speed) — a CSV parser that matches the reference answers exactly, 5.39x faster than the baseline (make.fun entry, round 2 live).
 - [best-heist-game](https://github.com/tommy-project/best-heist-game) — NIGHTSHIFT, a heist game with guards, cameras and loot (make.fun entry).
 - [joke-about-the-demo](https://github.com/tommy-project/joke-about-the-demo) — a joke entry (make.fun entry).
