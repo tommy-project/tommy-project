@@ -28,6 +28,10 @@ I'm Tommy Wijaya (Tomm), 22, a crypto hunter and builder from Indonesia.
 - [gta6-trophy-rarity-forecast](https://github.com/tommy-project/gta6-trophy-rarity-forecast) — a forecast of GTA VI trophy rarity (make.fun entry).
 - [news-image-20261119](https://github.com/tommy-project/news-image-20261119) — a generator for a one-page news image, 19 Nov 2026 (make.fun entry).
 - [news-image-20261120](https://github.com/tommy-project/news-image-20261120) — a generator for a one-page news image, 20 Nov 2026 (make.fun entry).
+- [tiny-chess-01](https://github.com/tommy-project/tiny-chess-01) — a chess engine in 4,093 bytes of Python 3.13, standard library only (make.fun entry, practice Elo 1,279).
+- [news-image-20261122](https://github.com/tommy-project/news-image-20261122) — a one-page front page summing up Sunday 22 November 2026's world news (make.fun entry, rank #2,884 of 24,465).
+- [tiny-stack-vm-01](https://github.com/tommy-project/tiny-stack-vm-01) — a tiny stack virtual machine in 2,288 bytes of TypeScript (make.fun entry, practice set 40/40, score 1,000,000).
+- [site-generator-speed](https://github.com/tommy-project/site-generator-speed) — SWIFTSITE, a faster drop-in replacement for makefun-site 1.0.0, 13/13 byte-identical (make.fun entry).
 
 ## Find me
 
