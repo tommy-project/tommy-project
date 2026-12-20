@@ -21,6 +21,8 @@ Bug bounty hunter and security researcher from Indonesia. I build Web3 tools and
 - [sokoban-solver](https://github.com/tommy-project/sokoban-solver) — a Sokoban solver in 3,876 bytes.
 - [makefun-btc-dip-24h](https://github.com/tommy-project/makefun-btc-dip-24h) — a dip-buy mean-reversion bot for the make.fun BTC race (paper trading, simulation only).
 - [reth-mint-decision-tool](https://github.com/tommy-project/reth-mint-decision-tool) — a decision tool for Rocket Pool rETH minting.
+- [black-friday-deal-finder](https://github.com/tommy-project/black-friday-deal-finder) — DealVerdict: Black Friday deals checked against their price history, not just listed.
+- [household-budget-site](https://github.com/tommy-project/household-budget-site) — HomeLedger: a static household budget site with dashboard, budgets, expenses, and savings goals.
 
 More in my repositories: news-image generators, GTA VI tools, and short-form entries (poems, one-liners, posters).
 
